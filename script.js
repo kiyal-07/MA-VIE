@@ -1,7 +1,7 @@
 const annee = 2026;
 
 /* ===== À PERSONNALISER ===== */
-const surnom = "MA DEMOISSELLE"; // comment tu l'appelles
+const surnom = "MA DEMOISELLE"; // comment tu l'appelles
 const signature = "TON PRÉNOM ✨🫶🏾"; // comment tu signes
 const numeroWhatsApp = "TONNUMERO"; // ton numéro, format international, sans + ni espaces (ex : 22507000000)
 const photos = [
